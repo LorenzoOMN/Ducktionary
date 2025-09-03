@@ -1,0 +1,16 @@
+// Verificar se é possível mudar para a skin anterior
+if (global.SkinEscolhida > 0 && !escolher_skins.mudando_skin) {
+    // Salvar a skin anterior
+    escolher_skins.previous_skin = global.SkinEscolhida;
+
+    // Se a skin anterior estiver desbloqueada e a skin atual também estiver desbloqueada
+    if (Skins.skins_struct[global.SkinEscolhida].desbloqueada && Skins.skins_struct[global.SkinEscolhida - 1].desbloqueada) {
+        global.SkinEscolhida -= 1; // Mudar para a skin anterior
+        escolher_skins.fade_alpha = 0; // Reiniciar a alpha de fade
+        escolher_skins.mudando_skin = true; // Indicar que a mudança de skin está em andamento
+    } else {
+        // Mudar para a skin anterior sem animação se a atual estiver desbloqueada e a anterior bloqueada
+        global.SkinEscolhida -= 1; // Mudar para a skin anterior
+        escolher_skins.fade_alpha = 1; // Definir alpha como 1 (totalmente visível)
+    }
+}

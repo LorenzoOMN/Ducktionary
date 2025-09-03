@@ -1,0 +1,16 @@
+{
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"Object10","order":1,"path":"objects/Object10/Object10.yy",},
+    {"name":"Object11","order":3,"path":"objects/Object11/Object11.yy",},
+    {"name":"Object12","order":2,"path":"objects/Object12/Object12.yy",},
+    {"name":"Object13","order":7,"path":"objects/Object13/Object13.yy",},
+    {"name":"oBorracha","order":8,"path":"objects/oBorracha/oBorracha.yy",},
+    {"name":"oBotaoSkin","order":4,"path":"objects/oBotaoSkin/oBotaoSkin.yy",},
+    {"name":"oSelect","order":9,"path":"objects/oSelect/oSelect.yy",},
+    {"name":"SetaD","order":6,"path":"objects/SetaD/SetaD.yy",},
+    {"name":"SetaE","order":5,"path":"objects/SetaE/SetaE.yy",},
+    {"name":"sSelect","order":1,"path":"sprites/sSelect/sSelect.yy",},
+    {"name":"sSelect2","order":2,"path":"sprites/sSelect2/sSelect2.yy",},
+  ],
+}

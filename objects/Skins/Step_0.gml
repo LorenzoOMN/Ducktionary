@@ -1,0 +1,1 @@
+escolhida = global.SkinAtual;
